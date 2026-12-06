@@ -44,9 +44,73 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u7537\u751F_\u559C"
+      - "\u6953"
+      - "\u559C\u6085"
+      - 
+      - 
+      - 
+      - 
+      - 1.2
+      - 
+      - "\u7537\u534A(\u559C).png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u7537\u751F_\u6012"
+      - "\u6953"
+      - "\u61A4\u6012"
+      - 
+      - 
+      - 
+      - 
+      - 1.2
+      - 
+      - "\u7537\u534A(\u6012).png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u5973\u751F_\u559C"
+      - "\u9234"
+      - "\u559C\u6085"
+      - 
+      - 
+      - 
+      - 
+      - 1.2
+      - 
+      - "\u5973\u534A(\u559C).png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u5973\u751F_\u6012"
+      - "\u9234"
+      - "\u61A4\u6012"
+      - 
+      - 
+      - 
+      - 
+      - 1.2
+      - 
+      - "\u5973\u534A(\u6012).png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/1123/Scenarios/1123.xls:Character
     type: 1
-    textLength: 166
+    textLength: 242
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f09795e423070b347b0d2f5e34dacd07, type: 3}
   - rows:
@@ -72,9 +136,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u6559\u5BA4"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6559\u5BA4.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/1123/Scenarios/1123.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 122
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f09795e423070b347b0d2f5e34dacd07, type: 3}
   - rows:
@@ -115,9 +194,42 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u4E2D\u9593"
+      - Character
+      - 0
+      - -30
+      - 200
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u5DE6\u908A"
+      - Character
+      - -300
+      - -30
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u53F3\u908A"
+      - Character
+      - 300
+      - -30
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/1123/Scenarios/1123.xls:Layer
     type: 1
-    textLength: 109
+    textLength: 168
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: f09795e423070b347b0d2f5e34dacd07, type: 3}
   - rows:
